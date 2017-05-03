@@ -7,19 +7,24 @@ v 1.0
 - [x] Test
 
 v 1.1
-- [ ] Talks#index
-- [ ] Talks#show
-- [ ] Filter talks by tags
-- [ ] Manage profile
-- [ ] Hover menu
+- [x] Talks#index
+- [x] Talks#show
+- [x] Filter talks by tags (At talks#show page only)
+- [x] Hover menu with embedded elements
 
 v. 1.2
+- [ ] Manage profile
+- [ ] Filter talks by tags (At talks#index page)
+- [ ] Search talks by tags / title
+- [ ] Bug fixing
+
+v. 1.3
 - [ ] Events#index
 - [ ] Events#show
-- [ ] Search events and talks
 - [ ] Decomposition talks.tags to event
+- [ ] Search event by tags / title
 
-v 1.3
+v 1.4
 - [ ] Potential talk topics voting
 - [ ] Members#index
 - [ ] Members#show
