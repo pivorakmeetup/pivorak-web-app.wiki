@@ -18,16 +18,10 @@ v. 1.2
 
 v. 1.3
 - [ ] Filter talks by tags (At talks#index)
-- [ ] Potential talk topics voting
 - [ ] Manage profile
 
-v 1.4
-- [ ] Events#index
-- [ ] Events#show
-- [ ] Decomposition talks.tags to event
-- [ ] Search event by tags / title
-
-v 1.5
+BACKLOG:
+- [ ] Potential talk topics voting
 - [ ] Members#index
 - [ ] Members#show
 - [ ] Search +members
