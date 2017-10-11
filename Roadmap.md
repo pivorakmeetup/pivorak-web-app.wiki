@@ -18,12 +18,12 @@ v. 1.2
 
 v. 1.3
 - [x] Manage profile
-- [ ] Filter talks by tags (At talks#index)
-- [ ] More mobile features ready
-
+- [ ] Talks#index, smart search by keyword [Talks Title, Tags and authors]
+- [ ] Better mobile header
 
 BACKLOG:
 - [ ] Potential talk topics voting
 - [ ] Members#index
 - [ ] Members#show
 - [ ] Search +members
+- [ ] Breadcumbs
