@@ -17,8 +17,9 @@ v. 1.2
 - [x] Bug fixing
 
 v. 1.3
+- [x] Manage profile
 - [ ] Filter talks by tags (At talks#index)
-- [ ] Manage profile
+
 
 BACKLOG:
 - [ ] Potential talk topics voting
