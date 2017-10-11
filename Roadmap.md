@@ -19,6 +19,7 @@ v. 1.2
 v. 1.3
 - [x] Manage profile
 - [ ] Filter talks by tags (At talks#index)
+- [ ] More mobile features ready
 
 
 BACKLOG:
